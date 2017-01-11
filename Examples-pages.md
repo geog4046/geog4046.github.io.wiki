@@ -1,3 +1,17 @@
+### CSS
+Simple use of the div in HTML and styling with CSS  
+http://geog4046instructor.github.io/examples/simple-css/
+
+### JavaScript
+Use jQuery's getJSON function to add GeoJSON data to a Leaflet map using ajax  
+http://geog4046instructor.github.io/examples/external-geojson/  
+
+Same as above but with a control to hide/show the GeoJSON layer  
+http://geog4046instructor.github.io/examples/external-geojson/index-layer-control.html  
+
+Use an ArcGIS geoprocessing service with Leaflet  
+http://geog4046instructor.github.io/examples/leaflet-geoprocessing/
+
 ### Leaflet
 http://leafletjs.com/examples/mobile.html  
 http://leafletjs.com/examples/choropleth.html  
