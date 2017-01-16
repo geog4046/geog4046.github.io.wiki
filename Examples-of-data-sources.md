@@ -7,9 +7,6 @@ http://server.arcgisonline.com/ArcGIS/rest/services/
 https://data.brla.gov  
 http://gis.brla.gov  
 
-### Census demographic data for a given point (JSON):
-http://www.broadbandmap.gov/broadbandmap/demographic/2014/coordinates?latitude=30&longitude=-90&format=json
-
 ### Data.gov
 http://catalog.data.gov/dataset
 
