@@ -1,4 +1,4 @@
-### CSS
+### HTML and CSS
 Simple use of the div in HTML and styling with CSS  
 http://geog4046instructor.github.io/examples/simple-css/
 
