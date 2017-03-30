@@ -2,6 +2,31 @@
 Simple use of the div in HTML and styling with CSS  
 http://geog4046instructor.github.io/examples/simple-css/
 
+### "Getting Started" examples
+ArcGIS JavaScript API
+https://geog4046.github.io/getting-started-examples/getting-started-arcgis.html
+
+Bootstrap
+https://geog4046.github.io/getting-started-examples/getting-started-bootstrap.html
+
+Carto
+https://geog4046.github.io/getting-started-examples/getting-started-carto.html
+
+A template for use in our course and beyond
+https://geog4046.github.io/getting-started-examples/getting-started-geog4046.html
+
+Google Maps API
+https://geog4046.github.io/getting-started-examples/getting-started-google.html
+
+jQuery
+https://geog4046.github.io/getting-started-examples/getting-started-jquery.html
+
+Leaflet
+https://geog4046.github.io/getting-started-examples/getting-started-leaflet.html
+
+Mapbox GL
+https://geog4046.github.io/getting-started-examples/getting-started-mapbox.html
+
 ### Leaflet
 Use an ArcGIS geoprocessing service with Leaflet  
 http://geog4046instructor.github.io/examples/leaflet-geoprocessing/  
