@@ -2,16 +2,16 @@
 Simple use of the div in HTML and styling with CSS  
 https://geog4046.github.io/examples/simple-css/
 
-Example HTML level 0: Basic skeleton of a web page
+Example HTML level 0: Basic skeleton of a web page  
 https://geog4046.github.io/examples/skeleton.html
 
-Example HTML level 1: Added some content and elements to the skeleton
+Example HTML level 1: Added some content and elements to the skeleton  
 https://geog4046.github.io/examples/intro-level-1/
 
-Example HTML level 2: Added more elements, added properties to some elements, control a form with jQuery
+Example HTML level 2: Added more elements, added properties to some elements, control a form with jQuery  
 https://geog4046.github.io/examples/intro-level-2/
 
-Example HTML level 3: Arranged content in Bootstrap grid and added Bootstrap styles
+Example HTML level 3: Arranged content in Bootstrap grid and added Bootstrap styles  
 https://geog4046.github.io/examples/intro-level-3/
 
 ### "Getting Started" examples
