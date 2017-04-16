@@ -40,7 +40,7 @@ http://geog4046instructor.github.io/examples/external-geojson/index-layer-contro
 Other  
 http://leafletjs.com/examples/mobile.html  
 http://leafletjs.com/examples/choropleth.html  
-http://leafletjs.com/examples/custom-icons.html (and midterm example)  
+http://leafletjs.com/examples/custom-icons.html 
 http://leafletjs.com/examples/crs-simple/crs-simple.html  
 http://build-failed.blogspot.com/2012/11/zoomable-image-with-leaflet.html  
 http://psousa.net/demos/zoom-images  
