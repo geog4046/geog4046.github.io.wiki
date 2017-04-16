@@ -1,43 +1,55 @@
 ### HTML and CSS
 Simple use of the div in HTML and styling with CSS  
-http://geog4046instructor.github.io/examples/simple-css/
+https://geog4046.github.io/examples/simple-css/
+
+Example HTML level 0: Basic skeleton of a web page
+https://geog4046.github.io/examples/skeleton.html
+
+Example HTML level 1: Added some content and elements to the skeleton
+https://geog4046.github.io/examples/intro-level-1/
+
+Example HTML level 2: Added more elements, added properties to some elements, control a form with jQuery
+https://geog4046.github.io/examples/intro-level-2/
+
+Example HTML level 3: Arranged content in Bootstrap grid and added Bootstrap styles
+https://geog4046.github.io/examples/intro-level-3/
 
 ### "Getting Started" examples
 ArcGIS JavaScript API  
-https://geog4046.github.io/getting-started-examples/getting-started-arcgis.html
+https://geog4046.github.io/examples/libraries/getting-started-arcgis.html
 
 Bootstrap  
-https://geog4046.github.io/getting-started-examples/getting-started-bootstrap.html
+https://geog4046.github.io/examples/libraries/getting-started-bootstrap.html
 
 Carto  
-https://geog4046.github.io/getting-started-examples/getting-started-carto.html
+https://geog4046.github.io/examples/libraries/getting-started-carto.html
 
 A template for use in our course and beyond  
-https://geog4046.github.io/getting-started-examples/getting-started-geog4046.html
+https://geog4046.github.io/examples/libraries/getting-started-geog4046.html
 
 Google Maps API  
-https://geog4046.github.io/getting-started-examples/getting-started-google.html
+https://geog4046.github.io/examples/libraries/getting-started-google.html
 
 jQuery  
-https://geog4046.github.io/getting-started-examples/getting-started-jquery.html
+https://geog4046.github.io/examples/libraries/getting-started-jquery.html
 
 Leaflet  
-https://geog4046.github.io/getting-started-examples/getting-started-leaflet.html
+https://geog4046.github.io/examples/libraries/getting-started-leaflet.html
 
 Mapbox GL  
-https://geog4046.github.io/getting-started-examples/getting-started-mapbox.html
+https://geog4046.github.io/examples/libraries/getting-started-mapbox.html
 
 ### Leaflet
 Use an ArcGIS geoprocessing service with Leaflet  
-http://geog4046instructor.github.io/examples/leaflet-geoprocessing/  
+https://geog4046.github.io/examples/leaflet-geoprocessing/  
 
 Use jQuery's getJSON function to add GeoJSON data to a Leaflet map using ajax  
-http://geog4046instructor.github.io/examples/external-geojson/  
+https://geog4046.github.io/examples/external-geojson/  
 
 Same as above but with a control to hide/show the GeoJSON layer  
-http://geog4046instructor.github.io/examples/external-geojson/index-layer-control.html  
+https://geog4046.github.io/examples/external-geojson/index-layer-control.html  
 
-Other  
+Other Leaflet examples
 http://leafletjs.com/examples/mobile.html  
 http://leafletjs.com/examples/choropleth.html  
 http://leafletjs.com/examples/custom-icons.html 
