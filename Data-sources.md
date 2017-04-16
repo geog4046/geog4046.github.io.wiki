@@ -1,13 +1,13 @@
 Many of these providers offer their data as web services, where they give access to the data as a kind of stream instead of a file that you download. They are like a utility, similar to electricity or Internet, in that you connect to it and it’s always on. They are meant to be "consumed" by applications, not by humans directly.
 
 ### ArcGIS:
-Tiled basemaps
+Tiled basemaps  
 http://server.arcgisonline.com/ArcGIS/rest/services/
 
-Living Atlas, a collection of ArcGIS Online web services, including premium Esri content
+Living Atlas, a collection of ArcGIS Online web services, including premium Esri content  
 https://livingatlas.arcgis.com
 
-Open Data, a repository with community contributions available in a variety of formats
+Open Data, a repository with community contributions available in a variety of formats  
 http://opendata.arcgis.com/
 
 ### Baton Rouge government:
