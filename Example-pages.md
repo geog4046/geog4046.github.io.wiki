@@ -52,10 +52,10 @@ https://geog4046.github.io/examples/external-geojson/
 Same as above but with a control to hide/show the GeoJSON layer  
 https://geog4046.github.io/examples/external-geojson/index-layer-control.html  
 
-Other Leaflet examples
+Other Leaflet examples  
 http://leafletjs.com/examples/mobile.html  
 http://leafletjs.com/examples/choropleth.html  
-http://leafletjs.com/examples/custom-icons.html 
+http://leafletjs.com/examples/custom-icons.html  
 http://leafletjs.com/examples/crs-simple/crs-simple.html  
 http://build-failed.blogspot.com/2012/11/zoomable-image-with-leaflet.html  
 http://psousa.net/demos/zoom-images  
