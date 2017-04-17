@@ -40,6 +40,9 @@ Mapbox GL
 https://geog4046.github.io/examples/libraries/getting-started-mapbox.html
 
 ### Leaflet
+A list of basemap examples for Leaflet  
+https://leaflet-extras.github.io/leaflet-providers/preview/
+
 Use an ArcGIS geoprocessing service with Leaflet  
 https://geog4046.github.io/examples/leaflet-geoprocessing/  
 
