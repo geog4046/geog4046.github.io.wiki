@@ -16,28 +16,28 @@ https://geog4046.github.io/examples/intro-level-3/
 
 ### "Getting Started" examples
 ArcGIS JavaScript API  
-https://geog4046.github.io/examples/libraries/getting-started-arcgis.html
+https://geog4046.github.io/examples/getting-started-arcgis.html
 
 Bootstrap  
-https://geog4046.github.io/examples/libraries/getting-started-bootstrap.html
+https://geog4046.github.io/examples/getting-started-bootstrap.html
 
 Carto  
-https://geog4046.github.io/examples/libraries/getting-started-carto.html
+https://geog4046.github.io/examples/getting-started-carto.html
 
 A template for use in our course and beyond  
-https://geog4046.github.io/examples/libraries/getting-started-geog4046.html
+https://geog4046.github.io/examples/getting-started-geog4046.html
 
 Google Maps API  
-https://geog4046.github.io/examples/libraries/getting-started-google.html
+https://geog4046.github.io/examples/getting-started-google.html
 
 jQuery  
-https://geog4046.github.io/examples/libraries/getting-started-jquery.html
+https://geog4046.github.io/examples/getting-started-jquery.html
 
 Leaflet  
-https://geog4046.github.io/examples/libraries/getting-started-leaflet.html
+https://geog4046.github.io/examples/getting-started-leaflet.html
 
 Mapbox GL  
-https://geog4046.github.io/examples/libraries/getting-started-mapbox.html
+https://geog4046.github.io/examples/getting-started-mapbox.html
 
 ### Leaflet
 A list of basemap examples for Leaflet  
