@@ -5,7 +5,7 @@ https://www.accuweather.com/en/us/baton-rouge-la/70806/weather-radar/329147
 
 http://www.fortnitechests.info/  
 
-https://www.google.com/map  
+https://www.google.com/maps  
 
 ### HTML and CSS
 Simple use of the div in HTML and styling with CSS  
