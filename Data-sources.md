@@ -14,10 +14,13 @@ https://livingatlas.arcgis.com
 Open Data, a repository with community contributions available in a variety of formats  
 http://opendata.arcgis.com/
 
-### Baton Rouge and parish government:
+### Baton Rouge, New Orleans, and Louisiana:
 https://data.brla.gov  
 http://gis.brla.gov  
 https://data-ebrgis.opendata.arcgis.com  
+https://portal-nolagis.opendata.arcgis.com  
+https://datadriven.nola.gov
+https://atlas.ga.lsu.edu
 
 ### Census API
 http://www.census.gov/data/developers/data-sets/acs-1year.html
