@@ -1,7 +1,7 @@
 Many of these providers offer their data as web services, where they give access to the data as a kind of stream instead of a file that you download. They are like a utility, similar to electricity or Internet, in that you connect to it and it’s always on. They are meant to be "consumed" by applications, not by humans directly.
 
 ### Course data  
-Miscellaneous layers  
+Miscellaneous layers for course exercises  
 http://portal.ga.lsu.edu/arcgis/home/group.html?id=ccf70c1c36a14eaa9472b189bd9326d3#content
 
 ### ArcGIS:
