@@ -14,9 +14,10 @@ https://livingatlas.arcgis.com
 Open Data, a repository with community contributions available in a variety of formats  
 http://opendata.arcgis.com/
 
-### Baton Rouge government:
+### Baton Rouge and parish government:
 https://data.brla.gov  
 http://gis.brla.gov  
+https://data-ebrgis.opendata.arcgis.com  
 
 ### Census API
 http://www.census.gov/data/developers/data-sets/acs-1year.html
@@ -28,19 +29,19 @@ http://catalog.data.gov/dataset
 http://gisweb.dotd.la.gov/ArcGIS/rest/services
 
 ### National Map
-http://services.nationalmap.gov/arcgis/rest/services
+http://services.nationalmap.gov/arcgis/rest/services  
 
-### NOAA
-http://www.nws.noaa.gov/gis/services.html
+### NOAA  
+http://www.nws.noaa.gov/gis/services.html  
 
-### NOAA nowCoast
-http://nowcoast.noaa.gov/arcgis/rest/services/nowcoast
+### NOAA nowCoast  
+http://nowcoast.noaa.gov/arcgis/rest/services/nowcoast  
 
-### TIGER/Line
-https://www.census.gov/geo/maps-data/data/tiger.html
+### TIGER/Line  
+https://www.census.gov/geo/maps-data/data/tiger.html  
 
 ### US Drought Monitor (KML and more)
-http://droughtmonitor.unl.edu/MapsAndData/GISData.aspx
+http://droughtmonitor.unl.edu  
 
 ### USGS earthquake feeds (CSV, GeoJSON):
 http://earthquake.usgs.gov/earthquakes/feed/v1.0/
