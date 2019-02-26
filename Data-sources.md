@@ -23,7 +23,7 @@ https://atlas.ga.lsu.edu
 http://www.census.gov/data/developers/data-sets/acs-1year.html
 
 ### Data.gov
-http://catalog.data.gov/dataset
+https://www.data.gov
 
 ### LA DOTD
 http://gisweb.dotd.la.gov/ArcGIS/rest/services
