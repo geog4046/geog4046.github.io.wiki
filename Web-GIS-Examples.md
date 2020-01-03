@@ -1,6 +1,6 @@
 Disclaimer: this list is only updated once a year, so some links may not work.
 
-### Web map examples
+## Websites that use Web GIS
 https://www.google.com/maps  
 
 https://geodesy.noaa.gov/storm_archive/storms/aug2016_lafloods/index.html  
@@ -9,62 +9,40 @@ https://www.accuweather.com/en/us/baton-rouge-la/70806/weather-radar/329147
 
 https://www.lootlake.info  
 
+## Source code for examples used in class
+https://github.com/geog4046/geog4046.github.io/tree/master/examples
 
-### HTML and CSS
-Simple use of the div in HTML and styling with CSS  
-https://geog4046.github.io/examples/simple-css/
+## "Getting Started" Tutorials  
+### Introduction to programming with JavaScript  
+https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics
 
-Example HTML level 0: Basic skeleton of a web page  
-https://geog4046.github.io/examples/skeleton.html
-
-Example HTML level 1: Added some content and elements to the skeleton  
-https://geog4046.github.io/examples/intro-level-1/
-
-Example HTML level 2: Added more elements, added properties to some elements, control a form with jQuery  
-https://geog4046.github.io/examples/intro-level-2/
-
-Example HTML level 3: Arranged content in Bootstrap grid and added Bootstrap styles  
-https://geog4046.github.io/examples/intro-level-3/
-
-### "Getting Started" examples
+### Introductions to libraries, APIs, and Frameworks
 ArcGIS JavaScript API  
-https://geog4046.github.io/examples/getting-started-arcgis.html
+https://developers.arcgis.com/javascript/latest/guide/quick-start
 
 Bootstrap  
-https://geog4046.github.io/examples/getting-started-bootstrap.html
+https://getbootstrap.com/docs/4.4/getting-started/introduction
 
-Carto  
-https://geog4046.github.io/examples/getting-started-carto.html
-
-A template for use in our course and beyond  
-https://geog4046.github.io/examples/getting-started-geog4046.html
+CARTO.js
+https://carto.com/developers/carto-js/v3/guides/getting-started
 
 Google Maps API  
-https://geog4046.github.io/examples/getting-started-google.html
+https://developers.google.com/maps/documentation/javascript/tutorial
 
 jQuery  
-https://geog4046.github.io/examples/getting-started-jquery.html
+https://learn.jquery.com/about-jquery/how-jquery-works
 
 Leaflet  
-https://geog4046.github.io/examples/getting-started-leaflet.html
+https://leafletjs.com/examples/quick-start
 
 Mapbox GL  
-https://geog4046.github.io/examples/getting-started-mapbox.html
+https://docs.mapbox.com/mapbox-gl-js/example/simple-map
 
-### Leaflet
+## Leaflet Resources
 A list of basemap examples for Leaflet  
 https://leaflet-extras.github.io/leaflet-providers/preview/
 
-Use an ArcGIS geoprocessing service with Leaflet  
-https://geog4046.github.io/examples/leaflet-geoprocessing/  
-
-Use jQuery's getJSON function to add GeoJSON data to a Leaflet map using ajax  
-https://geog4046.github.io/examples/external-geojson/  
-
-Same as above but with a control to hide/show the GeoJSON layer  
-https://geog4046.github.io/examples/external-geojson/index-layer-control.html  
-
-Other Leaflet examples  
+Leaflet examples  
 http://leafletjs.com/examples/mobile.html  
 http://leafletjs.com/examples/choropleth.html  
 http://leafletjs.com/examples/custom-icons.html  
@@ -75,7 +53,7 @@ http://esri.github.io/esri-leaflet/examples/visualize-points-as-a-heatmap.html
 http://esri.github.io/esri-leaflet/examples/visualizing-time-with-feature-layer.html  
 http://esri.github.io/esri-leaflet/examples/customizing-popups.html  
 
-### ArcGIS
+## ArcGIS Resources
 https://developers.arcgis.com/javascript/jssamples/widget_legend.html  
 https://developers.arcgis.com/javascript/jssamples/widget_scalebar.html  
 https://developers.arcgis.com/javascript/jssamples/index.html#popups_and_info_windows  
@@ -83,7 +61,7 @@ https://developers.arcgis.com/javascript/jssamples/index.html#online_and_portal
 https://developers.arcgis.com/javascript/jssamples/time_sliderwithdynamiclayer.html  
 https://developers.arcgis.com/javascript/jssamples/mobile_shake.html  
 
-### Google Maps
+### Google Maps Resources
 https://developers.google.com/maps/documentation/javascript/examples/map-geolocation  
 https://developers.google.com/maps/documentation/javascript/examples/save-infowindow  
 https://developers.google.com/maps/documentation/javascript/examples/maptype-styled-simple  
