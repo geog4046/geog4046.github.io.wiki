@@ -12,18 +12,18 @@ https://www.lootlake.info
 ## Source code for examples used in class
 https://github.com/geog4046/geog4046.github.io/tree/master/examples
 
-## "Getting Started" Tutorials  
-### Introduction to programming with JavaScript  
+
+## Introduction to programming with JavaScript  
 https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics
 
-### Introductions to libraries, APIs, and Frameworks
+## "Getting Started" Tutorials
 ArcGIS JavaScript API  
 https://developers.arcgis.com/javascript/latest/guide/quick-start
 
 Bootstrap  
 https://getbootstrap.com/docs/4.4/getting-started/introduction
 
-CARTO.js
+CARTO.js  
 https://carto.com/developers/carto-js/v3/guides/getting-started
 
 Google Maps API  
@@ -61,7 +61,7 @@ https://developers.arcgis.com/javascript/jssamples/index.html#online_and_portal
 https://developers.arcgis.com/javascript/jssamples/time_sliderwithdynamiclayer.html  
 https://developers.arcgis.com/javascript/jssamples/mobile_shake.html  
 
-### Google Maps Resources
+## Google Maps Resources
 https://developers.google.com/maps/documentation/javascript/examples/map-geolocation  
 https://developers.google.com/maps/documentation/javascript/examples/save-infowindow  
 https://developers.google.com/maps/documentation/javascript/examples/maptype-styled-simple  
