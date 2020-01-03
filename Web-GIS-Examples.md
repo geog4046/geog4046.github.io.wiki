@@ -53,17 +53,17 @@ http://esri.github.io/esri-leaflet/examples/visualize-points-as-a-heatmap.html
 http://esri.github.io/esri-leaflet/examples/visualizing-time-with-feature-layer.html  
 http://esri.github.io/esri-leaflet/examples/customizing-popups.html  
 
-### ArcGIS Resources
-https://developers.arcgis.com/javascript/jssamples/widget_legend.html  
-https://developers.arcgis.com/javascript/jssamples/widget_scalebar.html  
-https://developers.arcgis.com/javascript/jssamples/index.html#popups_and_info_windows  
-https://developers.arcgis.com/javascript/jssamples/index.html#online_and_portal  
-https://developers.arcgis.com/javascript/jssamples/time_sliderwithdynamiclayer.html  
-https://developers.arcgis.com/javascript/jssamples/mobile_shake.html  
+### ArcGIS Resources  
+https://developers.arcgis.com/javascript/latest/sample-code/widgets-legend/index.html  
+https://developers.arcgis.com/javascript/latest/sample-code/widgets-scalebar
+https://developers.arcgis.com/javascript/latest/sample-code/intro-popup
+https://developers.arcgis.com/javascript/latest/sample-code/webmap-basic 
+https://developers.arcgis.com/javascript/latest/sample-code/widgets-timeslider
+https://developers.arcgis.com/javascript/jssamples/mobile_shake.html (ArcGIS JavaScript API v3)  
 
 ### Google Maps Resources
 https://developers.google.com/maps/documentation/javascript/examples/map-geolocation  
-https://developers.google.com/maps/documentation/javascript/examples/save-infowindow  
+https://developers.google.com/maps/documentation/javascript/infowindows 
 https://developers.google.com/maps/documentation/javascript/examples/maptype-styled-simple  
 https://developers.google.com/maps/documentation/javascript/examples/aerial-simple  
 https://developers.google.com/maps/documentation/javascript/examples/directions-simple  
