@@ -1,6 +1,6 @@
 Disclaimer: this list is only updated once a year, so some links may not work.
 
-## Websites that use Web GIS
+### Websites that use Web GIS
 https://www.google.com/maps  
 
 https://geodesy.noaa.gov/storm_archive/storms/aug2016_lafloods/index.html  
@@ -9,14 +9,14 @@ https://www.accuweather.com/en/us/baton-rouge-la/70806/weather-radar/329147
 
 https://www.lootlake.info  
 
-## Source code for examples used in class
+### Source code for examples used in class
 https://github.com/geog4046/geog4046.github.io/tree/master/examples
 
 
-## Introduction to programming with JavaScript  
+### Introduction to programming with JavaScript  
 https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics
 
-## "Getting Started" Tutorials
+### "Getting Started" Tutorials
 ArcGIS JavaScript API  
 https://developers.arcgis.com/javascript/latest/guide/quick-start
 
@@ -38,7 +38,7 @@ https://leafletjs.com/examples/quick-start
 Mapbox GL  
 https://docs.mapbox.com/mapbox-gl-js/example/simple-map
 
-## Leaflet Resources
+### Leaflet Resources
 A list of basemap examples for Leaflet  
 https://leaflet-extras.github.io/leaflet-providers/preview/
 
@@ -53,7 +53,7 @@ http://esri.github.io/esri-leaflet/examples/visualize-points-as-a-heatmap.html
 http://esri.github.io/esri-leaflet/examples/visualizing-time-with-feature-layer.html  
 http://esri.github.io/esri-leaflet/examples/customizing-popups.html  
 
-## ArcGIS Resources
+### ArcGIS Resources
 https://developers.arcgis.com/javascript/jssamples/widget_legend.html  
 https://developers.arcgis.com/javascript/jssamples/widget_scalebar.html  
 https://developers.arcgis.com/javascript/jssamples/index.html#popups_and_info_windows  
@@ -61,7 +61,7 @@ https://developers.arcgis.com/javascript/jssamples/index.html#online_and_portal
 https://developers.arcgis.com/javascript/jssamples/time_sliderwithdynamiclayer.html  
 https://developers.arcgis.com/javascript/jssamples/mobile_shake.html  
 
-## Google Maps Resources
+### Google Maps Resources
 https://developers.google.com/maps/documentation/javascript/examples/map-geolocation  
 https://developers.google.com/maps/documentation/javascript/examples/save-infowindow  
 https://developers.google.com/maps/documentation/javascript/examples/maptype-styled-simple  
