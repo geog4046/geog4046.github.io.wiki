@@ -10,8 +10,7 @@ https://www.accuweather.com/en/us/baton-rouge-la/70806/weather-radar/329147
 https://www.lootlake.info  
 
 ### Source code for examples used in class
-https://github.com/geog4046/geog4046.github.io/tree/master/examples
-
+https://github.com/geog4046/geog4046.github.io/tree/master/examples  
 
 ### Introduction to programming with JavaScript  
 https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics
