@@ -1,11 +1,14 @@
+Disclaimer: this list is only updated once a year, so some links may not work.
+
 ### Web map examples
+https://www.google.com/maps  
+
 https://geodesy.noaa.gov/storm_archive/storms/aug2016_lafloods/index.html  
 
 https://www.accuweather.com/en/us/baton-rouge-la/70806/weather-radar/329147  
 
-http://www.fortnitechests.info/  
+https://www.lootlake.info  
 
-https://www.google.com/maps  
 
 ### HTML and CSS
 Simple use of the div in HTML and styling with CSS  
