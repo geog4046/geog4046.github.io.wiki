@@ -12,8 +12,9 @@ https://www.lootlake.info
 ### Source code for examples used in class
 https://github.com/geog4046/geog4046.github.io/tree/master/examples  
 
-### Introduction to programming with JavaScript  
-https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics
+### Introduction to HTML and JavaScript  
+https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics  
+https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics  
 
 ### "Getting Started" Tutorials
 ArcGIS JavaScript API  
