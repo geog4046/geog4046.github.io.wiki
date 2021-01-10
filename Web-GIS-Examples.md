@@ -7,6 +7,8 @@ https://geodesy.noaa.gov/storm_archive/storms/aug2016_lafloods/index.html
 
 https://www.accuweather.com/en/us/baton-rouge-la/70806/weather-radar/329147  
 
+https://storymaps.arcgis.com/collections/c5179187e1fd477b8b4902efc05fbc9c?item=9
+
 https://www.lootlake.info  
 
 ### Source code for examples used in class
