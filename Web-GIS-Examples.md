@@ -13,6 +13,8 @@ https://storymaps.arcgis.com/collections/c5179187e1fd477b8b4902efc05fbc9c?item=9
 
 https://www.lootlake.info  
 
+https://geog4046.github.io/examples/starstuff  
+
 ### Source code for examples used in class
 https://github.com/geog4046/geog4046.github.io/tree/master/examples  
 
