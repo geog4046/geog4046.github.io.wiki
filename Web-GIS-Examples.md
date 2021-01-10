@@ -1,6 +1,8 @@
 Disclaimer: this list is only updated once a year, so some links may not work.
 
 ### Websites that use Web GIS
+https://earth.google.com/web
+
 https://www.google.com/maps  
 
 https://geodesy.noaa.gov/storm_archive/storms/aug2016_lafloods/index.html  
