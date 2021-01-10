@@ -9,7 +9,7 @@ https://www.accuweather.com/en/us/baton-rouge-la/70806/weather-radar/329147
 
 https://gisanddata.maps.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6  
 
-https://storymaps.arcgis.com/collections/c5179187e1fd477b8b4902efc05fbc9c?item=9  
+https://storymaps.arcgis.com/stories/5985c0af444c4fbbb53b92a1bf880503  
 
 https://www.lootlake.info  
 
