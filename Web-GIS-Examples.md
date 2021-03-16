@@ -26,7 +26,7 @@ https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/Java
 
 ### "Getting Started" Tutorials
 ArcGIS JavaScript API  
-https://developers.arcgis.com/javascript/latest/guide/quick-start
+https://developers.arcgis.com/javascript/latest/display-a-map
 
 Bootstrap  
 https://getbootstrap.com/docs/4.4/getting-started/introduction
