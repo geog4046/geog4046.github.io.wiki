@@ -44,9 +44,6 @@ http://www.nws.noaa.gov/gis/services.html
 ### NOAA nowCoast  
 http://nowcoast.noaa.gov/arcgis/rest/services/nowcoast  
 
-### TIGER/Line  
-https://www.census.gov/geo/maps-data/data/tiger.html  
-
 ### US Drought Monitor (KML and more)
 http://droughtmonitor.unl.edu  
 
