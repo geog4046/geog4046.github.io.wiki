@@ -22,8 +22,8 @@ https://atlas.ga.lsu.edu
 TIGER data (boundaries for states, counties, school districts, etc.)  
 https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html  
 
-American Fact Finder (population, etc.)  
-https://factfinder.census.gov/faces/nav/jsf/pages/index.xhtml  
+Census Data Explorer (population, etc.)  
+https://data.census.gov/cedsci/  
 
 ### Data.gov
 https://www.data.gov
