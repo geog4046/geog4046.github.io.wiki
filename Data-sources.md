@@ -32,17 +32,13 @@ https://www.data.gov
 http://gisweb.dotd.la.gov/ArcGIS/rest/services
 
 ### USGS National Map
-https://viewer.nationalmap.gov/services  
-http://services.nationalmap.gov/arcgis/rest/services  
+https://apps.nationalmap.gov/viewer/  
 
 ### USGS Earth Explorer (imagery)  
 https://earthexplorer.usgs.gov/  
 
-### NOAA  
-http://www.nws.noaa.gov/gis/services.html  
-
-### NOAA nowCoast  
-http://nowcoast.noaa.gov/arcgis/rest/services/nowcoast  
+### NOAA Coast web services
+https://coast.noaa.gov/arcgis/rest/services  
 
 ### US Drought Monitor (KML and more)
 http://droughtmonitor.unl.edu  
