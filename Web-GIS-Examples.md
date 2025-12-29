@@ -75,7 +75,6 @@ https://developers.arcgis.com/javascript/jssamples/mobile_shake.html (ArcGIS Jav
 https://developers.google.com/maps/documentation/javascript/examples/map-geolocation  
 https://developers.google.com/maps/documentation/javascript/infowindows 
 https://developers.google.com/maps/documentation/javascript/examples/maptype-styled-simple  
-https://developers.google.com/maps/documentation/javascript/examples/aerial-simple  
 https://developers.google.com/maps/documentation/javascript/examples/directions-simple  
 https://developers.google.com/maps/documentation/javascript/examples/geocoding-simple  
 https://developers.google.com/maps/documentation/javascript/examples/layer-fusiontables-heatmap  
