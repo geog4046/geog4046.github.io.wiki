@@ -58,8 +58,7 @@ http://leafletjs.com/examples/mobile.html
 http://leafletjs.com/examples/choropleth.html  
 http://leafletjs.com/examples/custom-icons.html  
 http://leafletjs.com/examples/crs-simple/crs-simple.html  
-http://build-failed.blogspot.com/2012/11/zoomable-image-with-leaflet.html  
-http://psousa.net/demos/zoom-images  
+http://build-failed.blogspot.com/2012/11/zoomable-image-with-leaflet.html   
 http://esri.github.io/esri-leaflet/examples/visualize-points-as-a-heatmap.html  
 http://esri.github.io/esri-leaflet/examples/visualizing-time-with-feature-layer.html  
 http://esri.github.io/esri-leaflet/examples/customizing-popups.html  
